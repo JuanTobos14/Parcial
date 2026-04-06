@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt Me!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ADOPT ME!</h1>
+    </header>
+
+    <main>
+        <section class="gallery">
+            <div class="animal-item" data-id="1">
+                <img src="Images/0bfd3ba56f270501979bab5241227db7.jpg" alt="Pateo" class="entry-anim">
+            </div>
+            <div class="animal-item" data-id="2">
+                <img src="Images/a819d724013cafde7a652470f48c26ae.jpg" alt="Gipsi" class="entry-anim">
+            </div>
+            <div class="animal-item" data-id="3">
+                <img src="Images/bec2d20aab7396f549eacc56f25e9cd6.jpg" alt="Amatista" class="entry-anim">
+            </div>
+            <div class="animal-item" data-id="4">
+                <img src="Images/eedf33d54f02674714eea7b0752e52c6.jpg" alt="Gomelo" class="entry-anim">
+            </div>
+        </section>
+
+        <p class="instruction">Haz Clic sobre cada animalito y conoce más sobre quien es</p>
+
+        <section id="details" class="info-panel">
+            <div class="grid-container">
+                <div class="info-col">
+                    <h2 id="name-age"></h2>
+                    <p id="species" class="species-text"></p>
+                    <h3>Cuidados</h3>
+                    <ul id="care-list" class="list-style"></ul>
+                </div>
+                <div class="info-col">
+                    <h3>Historia</h3>
+                    <p id="history-text"></p>
+                </div>
+            </div>
+            <div class="action-bar">
+                <button class="btn-primary">ADOPTAR AHORA</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Adopt Me!</p>
+        <p>Calle Falsa 123, Ciudad de los Animales</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

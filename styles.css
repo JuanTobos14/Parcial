@@ -1,0 +1,155 @@
+:root {
+    --turquoise: #30ADB1;
+    --purple: #9D3EA7;
+    --soft-gray: #F2E9EC;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--white); /* Fondo limpio como el wireframe */
+}
+
+header {
+    background-color: var(--white);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #E91E63; /* Rosa vibrante del logo ADOPT ME! en Figma */
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* Galería: Ocupa todo el ancho, alto 580px, sin gaps */
+.gallery {
+    display: flex;
+    width: 100%;
+    height: 580px;
+    background-color: #000;
+}
+
+.animal-item {
+    flex: 1;
+    height: 100%;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    /* Colores de fondo para que las fotos se "tinten" al bajar opacidad */
+    background-color: var(--purple); 
+}
+
+/* Alternar colores de fondo según el wireframe */
+.animal-item:nth-child(even) {
+    background-color: var(--turquoise);
+}
+
+.animal-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5; /* Opacidad baja por defecto */
+    transition: opacity 0.3s ease;
+}
+
+/* HOVER: La imagen se aclara un poco al pasar el mouse */
+.animal-item:hover img {
+    opacity: 0.75;
+}
+
+/* CLICK/ACTIVE: La imagen se ve al 100% (oculta el color de fondo) */
+.animal-item.active img {
+    opacity: 1;
+}
+
+.instruction {
+    text-align: center;
+    padding: 50px 20px;
+    font-size: 1.4rem;
+    background-color: #E9E9E9; /* Gris claro de la sección de texto en Figma */
+    color: #000;
+}
+
+/* Panel de información */
+.info-panel {
+    display: none;
+    padding: 60px 10%;
+    animation: fadeIn 0.5s ease;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+h2, h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.species-text {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.list-style {
+    list-style: none;
+}
+
+.list-style li {
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.list-style li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    font-size: 1.5rem;
+}
+
+.action-bar {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.btn-primary {
+    background-color: var(--turquoise);
+    color: white;
+    border: none;
+    padding: 18px 45px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER: Color Turquesa solicitado */
+footer {
+    background-color: var(--turquoise);
+    color: var(--white);
+    padding: 40px 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
